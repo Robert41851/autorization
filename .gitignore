@@ -1,1 +1,1 @@
-key.key, password.txt, .gitattributes
+key.key, password.txt, .gitattributes, __pycache__
